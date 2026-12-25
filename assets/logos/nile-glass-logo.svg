@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" width="220" height="120" fill="none">
+  <!-- Diamond dot above n -->
+  <polygon points="82,4 94,13 82,22 70,13" fill="#5EC2C6"/>
+  <!-- Stylized geometric serif 'n' in deep glass navy -->
+  <path d="M52 28 H64 L64 31 C68 27 74 26 83 26 C97 26 105 34 105 49 V81 H110 V85 H84 V81 H89 V49 C89 40 85 35 77 35 C71 35 67 38 64 43 V81 H69 V85 H47 V81 H52 V32 H47 V28 H52 Z" fill="#164F7B"/>
+  <!-- Stylized geometric 'G' in coastal glass teal -->
+  <path d="M167 48 H151 V44 C151 37 148 34 142 34 C135 34 132 39 132 55 C132 71 135 77 143 77 C149 77 153 74 153 66 V61 H143 V56 H171 V61 H168 V85 H160 L158 79 C153 84 147 86 139 86 C122 86 114 75 114 55 C114 35 123 25 142 25 C154 25 162 30 166 40 L167 48 Z" fill="#5EC2C6"/>
+  <!-- Wordmark: Nile Glass -->
+  <text x="110" y="105" text-anchor="middle" font-family="'Georgia', 'Playfair Display', serif" font-size="22" font-weight="900" letter-spacing="0.4">
+    <tspan fill="#164F7B">Nile </tspan>
+    <tspan fill="#5EC2C6">Glass</tspan>
+  </text>
+  <text x="110" y="117" text-anchor="middle" font-family="'Cairo', 'Segoe UI', Arial, sans-serif" font-size="8.2" font-weight="600" fill="#5A8396" letter-spacing="3.2">GLASS PROCESSING</text>
+</svg>

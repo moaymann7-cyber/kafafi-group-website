@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كفافي جروب للصناعات المعدنية | Kafafi Group for Metal Industries</title>
+  <meta name="description" content="كفافي جروب للصناعات المعدنية — مجموعة متكاملة تضم نايل تال لتجارة الألومنيوم والأعمال المتكاملة، نايل جلاس لتصنيع زجاج الواجهات والسيكوريت، ونايل بوند لتصنيع ألواح الكلادينج." />
+  <link rel="icon" type="image/svg+xml" href="assets/logos/kafafi-group-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link" id="brandLogoLink" aria-label="Kafafi Group">
+        <img src="assets/logos/kafafi-group-logo.svg" alt="كفافي جروب للصناعات المعدنية" />
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-i18n="nav.home">الرئيسية</a>
+        <a href="#companies" class="nav-link" data-i18n="nav.companies">شركاتنا</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">المشروعات</a>
+        <a href="#locations" class="nav-link" data-i18n="nav.locations">المقر والمصنع</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">تواصل معنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span id="langLabel">EN</span>
+        </button>
+        <a href="#contact" class="btn btn-primary header-cta" id="headerRfqBtn" data-i18n="nav.rfq">طلب عرض سعر</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="assets/images/hero_facade.jpg" alt="واجهات زجاجية وكلادينج حديثة من تنفيذ كفافي جروب" />
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content-wrap">
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-kicker" data-i18n="hero.kicker">من التصنيع إلى التنفيذ المتكامل في مصر</div>
+            <h1 class="hero-title" data-i18n="hero.title">كفافي جروب للصناعات المعدنية</h1>
+            <p class="hero-lead" data-i18n="hero.lead">
+              مجموعة صناعية وهندسية متكاملة تضم ثلاث شركات متخصصة في تجارة الألومنيوم والأعمال المتكاملة، وتصنيع زجاج الواجهات والسيكوريت، وإنتاج ألواح الكلادينج بأعلى معايير الجودة والالتزام الزمني.
+            </p>
+            <div class="hero-ctas">
+              <a href="#companies" class="btn btn-primary" id="heroExploreBtn">
+                <span data-i18n="hero.ctaPrimary">استكشف شركاتنا الثلاث</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a href="#contact" class="btn btn-ghost-light" id="heroContactBtn" data-i18n="hero.ctaSecondary">تواصل معنا واطلب عرض سعر</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Quick Subsidiary Navigation Bar -->
+      <div class="hero-subsidiaries">
+        <div class="container" style="padding-inline: 0;">
+          <div class="hero-sub-grid">
+            <a href="#nile-tal" class="hero-sub-card" id="heroJumpTal">
+              <div class="hero-sub-info">
+                <h3 data-i18n="sub.tal.name">نايل تال — Nile Tal</h3>
+                <p data-i18n="sub.tal.short">تجارة الألومنيوم، الواجهات والأعمال المتكاملة</p>
+              </div>
+              <span class="hero-sub-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </a>
+
+            <a href="#nile-glass" class="hero-sub-card" id="heroJumpGlass">
+              <div class="hero-sub-info">
+                <h3 data-i18n="sub.glass.name">نايل جلاس — Nile Glass</h3>
+                <p data-i18n="sub.glass.short">مصنع زجاج الواجهات والسيكوريت والكيرتن وول</p>
+              </div>
+              <span class="hero-sub-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </a>
+
+            <a href="#nile-bond" class="hero-sub-card" id="heroJumpBond">
+              <div class="hero-sub-info">
+                <h3 data-i18n="sub.bond.name">نايل بوند — Nile Bond</h3>
+                <p data-i18n="sub.bond.short">مصنع ألواح الكلادينج للواجهات المعمارية</p>
+              </div>
+              <span class="hero-sub-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GROUP OVERVIEW ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="overview-grid">
+          <div class="overview-text reveal">
+            <div class="eyebrow" data-i18n="about.eyebrow">عن المجموعة</div>
+            <h2 class="section-title" data-i18n="about.title">منظومة صناعية واحدة تختصر الوقت وتضمن الجودة</h2>
+            <p data-i18n="about.p1">
+              تقوم فلسفة كفافي جروب للصناعات المعدنية على التكامل الكامل بين التصنيع المحلي والتنفيذ الهندسي في المواقع؛ فمن خلال مصانعنا في وادي حوف والإدارة الهندسية في زهراء المعادي، نوفر للعملاء وشركات المقاولات والمطورين العقاريين حلولاً شاملة تحت سقف واحد.
+            </p>
+            <p data-i18n="about.p2">
+              ننفذ مشروعاتنا وفق برامج زمنية دقيقة ومواصفات قياسية معتمدة، بدءاً من توريد وتصنيع ألواح الكلادينج وزجاج السيكوريت والواجهات وحتى التركيب والتسليم النهائي للأعمال المتكاملة والمشروعات القومية الكبرى.
+            </p>
+            <div class="leader-note">
+              <strong data-i18n="about.leaderName">م / رائد كفافي</strong>
+              <span data-i18n="about.leaderRole">المدير العام — كفافي جروب للصناعات المعدنية</span>
+            </div>
+          </div>
+
+          <div class="metrics-grid reveal">
+            <div class="metric-tile">
+              <div class="metric-value">3<span>+</span></div>
+              <div class="metric-label" data-i18n="stats.companies">شركات ومصانع متكاملة</div>
+            </div>
+            <div class="metric-tile">
+              <div class="metric-value">100<span>%</span></div>
+              <div class="metric-label" data-i18n="stats.chain">تكامل من المصنع إلى الموقع</div>
+            </div>
+            <div class="metric-tile">
+              <div class="metric-value">6<span>+</span></div>
+              <div class="metric-label" data-i18n="stats.projects">مشروعات قومية وكبرى بارزة</div>
+            </div>
+            <div class="metric-tile">
+              <div class="metric-value" data-i18n="stats.locationVal">القاهرة</div>
+              <div class="metric-label" data-i18n="stats.locationLabel">مقر زهراء المعادي ومصنع وادي حوف</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== THREE SUBSIDIARIES ===================== -->
+    <section class="section section-muted" id="companies">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <div class="eyebrow" data-i18n="companies.eyebrow">شركات كفافي جروب</div>
+          <h2 class="section-title" data-i18n="companies.title">ثلاث شركات متخصصة تغطي كافة احتياجات الواجهات والأعمال المعدنية</h2>
+          <p class="section-subtitle" data-i18n="companies.subtitle">
+            اختر الشركة المناسبة لمشروعك للاطلاع على التفاصيل الفنية والخدمات والتواصل المباشر مع فريق المبيعات والمشروعات.
+          </p>
+        </div>
+
+        <!-- 1. NILE TAL -->
+        <article class="company-panel reveal" id="nile-tal">
+          <div class="company-media">
+            <img src="assets/images/nile_tal_tower.jpg" alt="واجهات أبراج سموحة - نايل تال لتجارة الألومنيوم والأعمال المتكاملة" />
+            <span class="company-index">01 / <span data-i18n="company.badgeContracting">تنفيذ وأعمال متكاملة</span></span>
+          </div>
+          <div class="company-info">
+            <div class="company-logo-box">
+              <img src="assets/logos/nile-tal-logo.svg" alt="شعار نايل تال Nile Tal" />
+            </div>
+            <h3 class="company-title" data-i18n="tal.title">شركة نايل تال لتجارة الألومنيوم والأعمال المتكاملة</h3>
+            <div class="company-tagline" data-i18n="tal.tagline">شريكك الهندسي في الواجهات والمشروعات الكبرى</div>
+            <p class="company-desc" data-i18n="tal.desc">
+              تتولى نايل تال تنفيذ المشروعات الهندسية المتكاملة وأعمال الخرسانات والهياكل المعدنية وواجهات الزجاج والكيرتن وول والكلادينج، مع سجل أعمال يضم أبراجاً سكنية وتجارية ومشروعات قومية وبنية تحتية في الإسكندرية والعاصمة الإدارية والعريش.
+            </p>
+            <ul class="capability-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="tal.cap1">واجهات زجاجية وكيرتن وول</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="tal.cap2">أعمال الكلادينج والتجاليد</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="tal.cap3">مشروعات خرسانية وأعمال متكاملة</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="tal.cap4">تجارة وتوريد قطاعات الألومنيوم</span>
+              </li>
+            </ul>
+            <div class="company-actions">
+              <button type="button" class="btn btn-navy open-company-modal" data-company="nile-tal" id="openModalTal" data-i18n="company.viewDetails">عرض التفاصيل والسابقة</button>
+              <a href="tel:01114100052" class="company-direct-phone" aria-label="اتصل بنايل تال">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>01114100052</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. NILE GLASS -->
+        <article class="company-panel reverse reveal" id="nile-glass">
+          <div class="company-media">
+            <img src="assets/images/nile_glass_factory.jpg" alt="مصنع نايل جلاس لمعالجة وإنتاج زجاج الواجهات والسيكوريت" />
+            <span class="company-index">02 / <span data-i18n="company.badgeGlass">تصنيع ومعالجة الزجاج</span></span>
+          </div>
+          <div class="company-info">
+            <div class="company-logo-box tall">
+              <img src="assets/logos/nile-glass-logo.svg" alt="شعار نايل جلاس Nile Glass" />
+            </div>
+            <h3 class="company-title" data-i18n="glass.title">شركة نايل جلاس لتصنيع ومعالجة الزجاج</h3>
+            <div class="company-tagline" data-i18n="glass.tagline">دقة التصنيع في زجاج الواجهات والسيكوريت والكيرتن وول</div>
+            <p class="company-desc" data-i18n="glass.desc">
+              مصنع متخصص داخل كفافي جروب لإنتاج ومعالجة الزجاج المعماري بمقاسات وسماكات متعددة وفق طلبات المشروعات، بما يشمل زجاج الواجهات والسيكوريت الشفاف والملون (حتى 10 مم وأكثر) وزجاج الكيرتن وول والأبواب والشبابيك الزجاجية.
+            </p>
+            <ul class="capability-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="glass.cap1">زجاج واجهات وكيرتن وول</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="glass.cap2">زجاج سيكوريت مقسّى (10 مم+)</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="glass.cap3">أبواب وشبابيك زجاجية</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="glass.cap4">توريد كميات كبرى للمشروعات</span>
+              </li>
+            </ul>
+            <div class="company-actions">
+              <button type="button" class="btn btn-navy open-company-modal" data-company="nile-glass" id="openModalGlass" data-i18n="company.viewDetails">عرض التفاصيل والسابقة</button>
+              <a href="tel:01151899501" class="company-direct-phone" aria-label="اتصل بنايل جلاس">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>01151899501</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. NILE BOND -->
+        <article class="company-panel reveal" id="nile-bond">
+          <div class="company-media">
+            <img src="assets/images/nile_bond_cladding.jpg" alt="ألواح كلادينج واجهات من مصنع نايل بوند Nile Bond" />
+            <span class="company-index">03 / <span data-i18n="company.badgeCladding">تصنيع ألواح الكلادينج</span></span>
+          </div>
+          <div class="company-info">
+            <div class="company-logo-box tall">
+              <img src="assets/logos/nile-bond-logo.svg" alt="شعار نايل بوند Nile Bond" />
+            </div>
+            <h3 class="company-title" data-i18n="bond.title">شركة نايل بوند لتصنيع ألواح الكلادينج</h3>
+            <div class="company-tagline" data-i18n="bond.tagline">ألواح ألومنيوم مركبة (ACP) بجودة تدوم لسنوات</div>
+            <p class="company-desc" data-i18n="bond.desc">
+              مصنع متخصص تابع لمجموعة كفافي جروب لإنتاج ألواح الكلادينج المعمارية (Aluminum Composite Panel) بمقاس قياسي 125×320 سم وتشكيلة متنوعة من الألوان والتشطيبات المعدنية المصممة لمقاومة العوامل الجوية وإبراز الواجهات الحديثة.
+            </p>
+            <ul class="capability-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="bond.cap1">ألواح ACP مقاس 125×320 سم</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="bond.cap2">تشطيبات معدنية وألوان متعددة</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="bond.cap3">مقاومة عالية للحرارة والرطوبة</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="bond.cap4">توريد مباشر من المصنع للمشروع</span>
+              </li>
+            </ul>
+            <div class="company-actions">
+              <button type="button" class="btn btn-navy open-company-modal" data-company="nile-bond" id="openModalBond" data-i18n="company.viewDetails">عرض التفاصيل والسابقة</button>
+              <a href="tel:01101899905" class="company-direct-phone" aria-label="اتصل بنايل بوند">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>01101899905</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS GALLERY ===================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow" data-i18n="projects.eyebrow">سابقة الأعمال والمشروعات</div>
+          <h2 class="section-title" data-i18n="projects.title">مشروعات نفتخر بتنفيذها وتوريدها</h2>
+          <p class="section-subtitle" data-i18n="projects.subtitle">
+            نماذج من أبرز مشروعات الواجهات، الكيرتن وول، الكلادينج، والإنشاءات المتكاملة التي نفذتها وساهمت فيها شركات كفافي جروب في مختلف أنحاء مصر.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-filter="all" id="filterAll" data-i18n="filter.all">الكل</button>
+          <button type="button" class="filter-btn" data-filter="nile-tal" id="filterTal" data-i18n="filter.tal">نايل تال</button>
+          <button type="button" class="filter-btn" data-filter="nile-glass" id="filterGlass" data-i18n="filter.glass">نايل جلاس</button>
+          <button type="button" class="filter-btn" data-filter="nile-bond" id="filterBond" data-i18n="filter.bond">نايل بوند</button>
+          <button type="button" class="filter-btn" data-filter="ongoing" id="filterOngoing" data-i18n="filter.ongoing">جاري التنفيذ</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: Smouha Towers -->
+          <article class="project-card reveal" data-categories="nile-tal">
+            <div class="project-thumb">
+              <img src="assets/images/nile_tal_tower.jpg" alt="واجهات أبراج سموحة" />
+              <span class="project-status" data-i18n="status.completed">تم التنفيذ</span>
+            </div>
+            <div class="project-body">
+              <div class="project-company-tag" data-i18n="proj1.company">نايل تال — Nile Tal</div>
+              <h3 class="project-title" data-i18n="proj1.title">واجهات أبراج سموحة</h3>
+              <p class="project-meta" data-i18n="proj1.desc">تنفيذ كامل لواجهات الأبراج بأحدث أنظمة الكيرتن وول وألواح الكلادينج المقاومة للرطوبة الساحلية.</p>
+              <div class="project-location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="proj1.loc">سموحة، الإسكندرية</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: 3Point Tower New Capital -->
+          <article class="project-card reveal" data-categories="nile-tal nile-glass">
+            <div class="project-thumb">
+              <img src="assets/images/project_new_capital.jpg" alt="برج 3Point في العاصمة الإدارية" />
+              <span class="project-status" data-i18n="status.completed">تم التنفيذ</span>
+            </div>
+            <div class="project-body">
+              <div class="project-company-tag" data-i18n="proj2.company">نايل تال • نايل جلاس</div>
+              <h3 class="project-title" data-i18n="proj2.title">برج 3Point — العاصمة الإدارية</h3>
+              <p class="project-meta" data-i18n="proj2.desc">أعمال واجهات زجاجية هندسية وكيرتن وول بتصميم معماري عصري في قلب العاصمة الإدارية الجديدة.</p>
+              <div class="project-location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="proj2.loc">العاصمة الإدارية الجديدة</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Arish Port & Airport -->
+          <article class="project-card reveal" data-categories="nile-tal nile-bond ongoing">
+            <div class="project-thumb">
+              <img src="assets/images/project_airport_gate.jpg" alt="ميناء العريش ومطار العريش" />
+              <span class="project-status ongoing" data-i18n="status.ongoing">جاري التنفيذ</span>
+            </div>
+            <div class="project-body">
+              <div class="project-company-tag" data-i18n="proj3.company">نايل تال • نايل بوند</div>
+              <h3 class="project-title" data-i18n="proj3.title">ميناء العريش ومطار العريش</h3>
+              <p class="project-meta" data-i18n="proj3.desc">تنفيذ أعمال الشاسيهات المعدنية وتجاليد الكلادينج للمظلات والبوابات والغرف ضمن البرنامج الزمني المعتمد.</p>
+              <div class="project-location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="proj3.loc">العريش، شمال سيناء</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Tourist Promenade -->
+          <article class="project-card reveal" data-categories="nile-tal">
+            <div class="project-thumb">
+              <img src="assets/images/hero_facade.jpg" alt="الممشى السياحي بطريق مصر الإسماعيلية" />
+              <span class="project-status" data-i18n="status.completed">تم التنفيذ</span>
+            </div>
+            <div class="project-body">
+              <div class="project-company-tag" data-i18n="proj4.company">نايل تال — Nile Tal</div>
+              <h3 class="project-title" data-i18n="proj4.title">الممشى السياحي — بجوار عدلي منصور</h3>
+              <p class="project-meta" data-i18n="proj4.desc">أعمال واجهات زجاجية وكيرتن وول وكلادينج وتكسيات معدنية متكاملة على محور طريق مصر الإسماعيلية.</p>
+              <div class="project-location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="proj4.loc">طريق مصر الإسماعيلية، القاهرة</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Kayan University Tanks -->
+          <article class="project-card reveal" data-categories="nile-tal">
+            <div class="project-thumb">
+              <img src="assets/images/nile_bond_cladding.jpg" alt="خزانات جامعة كيان في الكيان العسكري" />
+              <span class="project-status" data-i18n="status.completed">تم التنفيذ</span>
+            </div>
+            <div class="project-body">
+              <div class="project-company-tag" data-i18n="proj5.company">نايل تال — Nile Tal</div>
+              <h3 class="project-title" data-i18n="proj5.title">خزانات جامعة كيان — الكيان العسكري</h3>
+              <p class="project-meta" data-i18n="proj5.desc">مشروعات خرسانية وأعمال بنية تحتية متكاملة نُفذت وفق أعلى المواصفات الهندسية ومعايير الجودة.</p>
+              <div class="project-location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="proj5.loc">الكيان العسكري، العاصمة الإدارية</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Nile Glass & Bond Supply -->
+          <article class="project-card reveal" data-categories="nile-glass nile-bond">
+            <div class="project-thumb">
+              <img src="assets/images/nile_glass_factory.jpg" alt="توريد زجاج سيكوريت وألواح كلادينج لمشروعات الإسكان" />
+              <span class="project-status" data-i18n="status.supply">توريد صناعي</span>
+            </div>
+            <div class="project-body">
+              <div class="project-company-tag" data-i18n="proj6.company">نايل جلاس • نايل بوند</div>
+              <h3 class="project-title" data-i18n="proj6.title">توريدات مشروع سكن أهل مصر (السلام)</h3>
+              <p class="project-meta" data-i18n="proj6.desc">تصنيع وتوريد كميات كبرى من زجاج السيكوريت الشفاف 10 مم وألواح كلادينج نايل بوند مقاس 125×320 سم.</p>
+              <div class="project-location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="proj6.loc">مدينة السلام، القاهرة</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LOCATIONS (HQ & FACTORY) ===================== -->
+    <section class="section section-muted" id="locations">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <div class="eyebrow" data-i18n="loc.eyebrow">مواقعنا على الخريطة</div>
+          <h2 class="section-title" data-i18n="loc.title">المقر الرئيسي والمصنع</h2>
+          <p class="section-subtitle" data-i18n="loc.subtitle">
+            يسعدنا استقبالكم في مقر الإدارة الهندسية بزهراء المعادي أو زيارة خطوط الإنتاج في مصنعنا بوادي حوف.
+          </p>
+        </div>
+
+        <div class="locations-grid">
+          <!-- Head Office -->
+          <div class="location-card reveal">
+            <div class="location-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
+            </div>
+            <h3 data-i18n="loc.hqTitle">المقر الرئيسي (الإدارة)</h3>
+            <p class="location-address" data-i18n="loc.hqAddress">
+              زهراء المعادي، أبراج بدر، برج 14، الدور العاشر — القاهرة، مصر.
+            </p>
+            <div class="location-map-frame">
+              <iframe
+                title="موقع المقر الرئيسي لكفافي جروب - زهراء المعادي"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Zahraa%20Al%20Maadi%20Badr%20Buildings%20Cairo%20Egypt&t=&z=14&ie=UTF8&iwloc=&output=embed">
+              </iframe>
+            </div>
+            <div class="location-footer">
+              <a href="https://maps.google.com/?q=Zahraa+Al+Maadi+Badr+Buildings+Cairo+Egypt" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="openHqMap" data-i18n="loc.openMap">فتح في خرائط Google</a>
+            </div>
+          </div>
+
+          <!-- Factory -->
+          <div class="location-card reveal">
+            <div class="location-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1"/><path d="M12 18h1"/><path d="M7 18h1"/></svg>
+            </div>
+            <h3 data-i18n="loc.factoryTitle">المصنع (كفافي جروب / نايل جلاس / نايل بوند)</h3>
+            <p class="location-address" data-i18n="loc.factoryAddress">
+              وادي حوف، بجوار مصنع أليو مصر (Alumisr) — حلوان، القاهرة، مصر.
+            </p>
+            <div class="location-map-frame">
+              <iframe
+                title="موقع مصنع كفافي جروب - وادي حوف"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Wadi%20Hof%20Alumisr%20Helwan%20Cairo%20Egypt&t=&z=14&ie=UTF8&iwloc=&output=embed">
+              </iframe>
+            </div>
+            <div class="location-footer">
+              <a href="https://maps.google.com/?q=Wadi+Hof+Alumisr+Helwan+Cairo+Egypt" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="openFactoryMap" data-i18n="loc.openMap">فتح في خرائط Google</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT & RFQ ===================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="eyebrow" data-i18n="contact.eyebrow">تواصل معنا</div>
+            <h2 class="section-title" data-i18n="contact.title">ابدأ مشروعك مع كفافي جروب</h2>
+            <p class="section-subtitle" style="margin-bottom: 30px;" data-i18n="contact.subtitle">
+              تواصل مباشرة مع الشركة المعنية أو أرسل طلب عرض سعر وسيقوم فريقنا الهندسي والمبيعات بالرد عليك في أسرع وقت.
+            </p>
+
+            <div class="contact-directory">
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div style="width: 100%;">
+                  <h4 data-i18n="contact.talPhones">نايل تال — Nile Tal</h4>
+                  <div class="contact-phones">
+                    <a href="tel:01114100052">01114100052</a>
+                    <span style="color: var(--slate-400);">|</span>
+                    <a href="tel:01069884622">01069884622</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon" style="background: var(--teal-600);">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div style="width: 100%;">
+                  <h4 data-i18n="contact.gbPhones">نايل جلاس & نايل بوند (المصنع)</h4>
+                  <div class="contact-phones">
+                    <a href="tel:01151899501">01151899501</a>
+                    <span style="color: var(--slate-400);">|</span>
+                    <a href="tel:01101899905">01101899905</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon" style="background: var(--navy-700);">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <h4 data-i18n="contact.emailTitle">البريد الإلكتروني الرسمي</h4>
+                  <a href="mailto:info@nilengb.com" class="contact-email-link">info@nilengb.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RFQ Form -->
+          <div class="contact-form-card reveal">
+            <h3 data-i18n="form.title">طلب عرض سعر / استفسار</h3>
+            <p data-i18n="form.subtitle">حدد الشركة المطلوبة وتفاصيل المشروع وأرسلها مباشرة عبر واتساب أو البريد الإلكتروني.</p>
+
+            <form id="rfqForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="rfqName" data-i18n="form.nameLabel">الاسم الكامل *</label>
+                  <input type="text" id="rfqName" class="form-control" required data-i18n-placeholder="form.namePlaceholder" placeholder="أدخل اسمك أو اسم الشركة" />
+                </div>
+                <div class="form-group">
+                  <label for="rfqPhone" data-i18n="form.phoneLabel">رقم الهاتف *</label>
+                  <input type="tel" id="rfqPhone" class="form-control" required placeholder="01xxxxxxxxx" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="rfqCompany" data-i18n="form.companyLabel">الشركة المعنية</label>
+                <select id="rfqCompany" class="form-control">
+                  <option value="kafafi" data-i18n="form.optKafafi">كفافي جروب (استفسار عام / مشروع متكامل)</option>
+                  <option value="nile-tal" data-i18n="form.optTal">نايل تال — واجهات وألومنيوم وأعمال متكاملة</option>
+                  <option value="nile-glass" data-i18n="form.optGlass">نايل جلاس — زجاج واجهات وسيكوريت</option>
+                  <option value="nile-bond" data-i18n="form.optBond">نايل بوند — ألواح كلادينج (ACP)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="rfqDetails" data-i18n="form.detailsLabel">تفاصيل المشروع أو الكمية المطلوبة *</label>
+                <textarea id="rfqDetails" class="form-control" required data-i18n-placeholder="form.detailsPlaceholder" placeholder="اذكر نوع العمل (كيرتن وول، كلادينج، زجاج سيكوريت...)، موقع المشروع، وأي مقاسات أو كميات تقريبية..."></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-whatsapp" id="sendWhatsAppBtn">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.188 8.188 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24M8.53 7.33c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.16 1.68 2.57 4.07 3.6 1.99.86 2.4.69 2.83.65.43-.04 1.4-.57 1.6-1.12.2-.55.2-1.02.14-1.12-.06-.1-.22-.16-.46-.28s-1.4-.69-1.62-.77c-.22-.08-.38-.12-.54.12-.16.24-.62.77-.76.93-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.18-.71-.63-1.19-1.41-1.33-1.65-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.46-.39-.4-.54-.4z"/></svg>
+                  <span data-i18n="form.sendWa">إرسال عبر واتساب</span>
+                </button>
+                <button type="button" class="btn btn-navy" id="sendEmailBtn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  <span data-i18n="form.sendEmail">إرسال بالإيميل</span>
+                </button>
+              </div>
+              <p class="form-note" data-i18n="form.note">يتم توجيه رسالتك مباشرة إلى رقم الشركة المختارة لسرعة الرد.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand-box">
+            <img src="assets/logos/kafafi-group-logo.svg" alt="Kafafi Group" />
+          </div>
+          <p data-i18n="footer.about">
+            كفافي جروب للصناعات المعدنية — شريكك المتكامل في تصنيع ألواح الكلادينج، ومعالجة زجاج الواجهات والسيكوريت، وتنفيذ أعمال الألومنيوم والواجهات والمشروعات المتكاملة في مصر.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.companiesTitle">شركات المجموعة</h4>
+          <ul class="footer-links">
+            <li><button type="button" class="open-company-modal" data-company="nile-tal" data-i18n="sub.tal.name">نايل تال — Nile Tal</button></li>
+            <li><button type="button" class="open-company-modal" data-company="nile-glass" data-i18n="sub.glass.name">نايل جلاس — Nile Glass</button></li>
+            <li><button type="button" class="open-company-modal" data-company="nile-bond" data-i18n="sub.bond.name">نايل بوند — Nile Bond</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.quickLinks">روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="#home" data-i18n="nav.home">الرئيسية</a></li>
+            <li><a href="#about" data-i18n="about.eyebrow">عن المجموعة</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">المشروعات</a></li>
+            <li><a href="#locations" data-i18n="nav.locations">المقر والمصنع</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.contactTitle">العناوين والتواصل</h4>
+          <p class="footer-contact-line"><strong data-i18n="footer.hqLabel">الإدارة:</strong> <span data-i18n="loc.hqAddress">زهراء المعادي، أبراج بدر، برج 14، الدور العاشر — القاهرة، مصر.</span></p>
+          <p class="footer-contact-line"><strong data-i18n="footer.factoryLabel">المصنع:</strong> <span data-i18n="loc.factoryAddress">وادي حوف، بجوار مصنع أليو مصر (Alumisr) — حلوان، القاهرة، مصر.</span></p>
+          <p class="footer-contact-line" style="direction: ltr; text-align: start;">info@nilengb.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.copyright">© 2026 كفافي جروب للصناعات المعدنية. جميع الحقوق محفوظة.</span>
+        <span data-i18n="footer.gm">بإدارة م / رائد كفافي</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== COMPANY DETAIL MODAL ===================== -->
+  <div class="modal-backdrop" id="companyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal-hero">
+        <img id="modalHeroImg" src="" alt="" />
+        <div class="modal-hero-overlay">
+          <div class="modal-logo-badge">
+            <img id="modalLogoImg" src="" alt="" />
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <h2 id="modalTitle"></h2>
+        <div class="modal-subtitle" id="modalSubtitle"></div>
+        <p class="modal-desc" id="modalDesc"></p>
+
+        <h4 class="modal-section-title" id="modalSpecsTitle" data-i18n="modal.specsTitle">القدرات والمواصفات الفنية</h4>
+        <div class="modal-specs" id="modalSpecs"></div>
+
+        <div class="modal-cta-bar">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="modalWaBtn" data-i18n="modal.waCta">تواصل واتساب مباشر</a>
+          <a href="#" class="btn btn-navy" id="modalCallBtn" style="direction: ltr;"></a>
+          <button type="button" class="btn btn-outline" id="modalRfqJumpBtn" data-i18n="modal.rfqCta">طلب عرض سعر لهذه الشركة</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a href="https://wa.me/201114100052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%83%D9%81%D8%A7%D9%81%D9%8A%20%D8%AC%D8%B1%D9%88%D8%A8" target="_blank" rel="noopener noreferrer" class="floating-wa" id="floatingWaBtn" aria-label="WhatsApp Kafafi Group">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.188 8.188 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24M8.53 7.33c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.16 1.68 2.57 4.07 3.6 1.99.86 2.4.69 2.83.65.43-.04 1.4-.57 1.6-1.12.2-.55.2-1.02.14-1.12-.06-.1-.22-.16-.46-.28s-1.4-.69-1.62-.77c-.22-.08-.38-.12-.54.12-.16.24-.62.77-.76.93-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.18-.71-.63-1.19-1.41-1.33-1.65-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.46-.39-.4-.54-.4z"/></svg>
+  </a>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

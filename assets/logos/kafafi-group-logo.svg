@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 84" width="280" height="84" fill="none">
+  <!-- Architectural KG Monogram Emblem -->
+  <g transform="translate(8, 10)">
+    <!-- Outer geometric architectural frame -->
+    <path d="M8 6L32 0L56 6V54L32 64L8 54V6Z" fill="#0F2D46"/>
+    <!-- Left cyan glass facet -->
+    <path d="M12 10L30 5V58L12 50V10Z" fill="#18A1C7" opacity="0.92"/>
+    <!-- Structural diagonal bars forming stylized K / facade louvers -->
+    <rect x="17" y="16" width="5" height="32" rx="1" fill="#FFFFFF"/>
+    <path d="M24 31L39 16H46L30 32L47 48H39L24 33V31Z" fill="#FFFFFF"/>
+    <!-- Accent diamond -->
+    <rect x="29" y="6" width="6" height="6" transform="rotate(45 32 9)" fill="#7AD0D6"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="76" y="34" font-family="'Cairo', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800" fill="#0F2D46" letter-spacing="0.5">KAFAFI</text>
+  <text x="172" y="34" font-family="'Cairo', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="500" fill="#18A1C7" letter-spacing="0.5">GROUP</text>
+  <line x1="76" y1="43" x2="262" y2="43" stroke="#18A1C7" stroke-width="1.5" opacity="0.45"/>
+  <text x="76" y="60" font-family="'Cairo', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#2A465C">كفافي جروب للصناعات المعدنية</text>
+  <text x="76" y="74" font-family="'Cairo', 'Segoe UI', Arial, sans-serif" font-size="9.2" font-weight="600" fill="#64748B" letter-spacing="1.4">FOR METAL INDUSTRIES</text>
+</svg>
