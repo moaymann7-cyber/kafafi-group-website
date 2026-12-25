@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moaymann7-cyber.github.io/kafafi-group-website/sitemap.xml
